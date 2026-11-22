@@ -1,22 +1,25 @@
-<template>
-  <div class="syrup"></div>
-</template>
+<script setup lang="ts">
 
-<script setup lang="ts"></script>
-<style lang="scss" scoped>
-.syrup {
-  transform: translateY(400%);
-  position: relative;
-  width: 100%;
-  height: 20%;
-  animation: pour-tea 2s 1s forwards;
-  z-index: 2;
-  background: repeating-linear-gradient(
-    45deg,
-    var(--texture-color),
-    var(--texture-color) 10px,
-    rgba(225, 207, 149, 1) 10px,
-    rgba(225, 207, 149, 1) 20px
-  );
-}
-</style>
+type SyrupType = "none" | "vanilla" | "caramel" | "hazelnut";
+
+const syrupColors: Record<SyrupType, string> = {
+  none: "transparent",
+  vanilla: "#FFEFD5",
+  caramel: "#DAA520",
+  hazelnut: "#6B4423",
+};
+
+const props = defineProps<{
+  syrup: SyrupType;
+}>();
+
+</script>
+
+<template>
+  <div
+    class="syrup-layer"
+    :style="{
+      '--syrup-color': syrupColors[props.syrup]
+    }"
+  ></div>
+</template>
