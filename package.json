@@ -10,6 +10,7 @@
     "deploy": "gh-pages -d dist"
   },
   "dependencies": {
+    "firebase": "^13.4.0",
     "pinia": "^3.0.1",
     "pinia-plugin-persistedstate": "^4.2.0",
     "vue": "^3.4.19"
@@ -27,5 +28,18 @@
     "typescript": "^5.2.2",
     "vite": "^6.2.3",
     "vue-tsc": "^2.2.8"
-  }
+  },
+  "description": "Hello students! For detailed instructions and requirements regarding this project, please click on the link below:",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NoireRose/cis371-assignment5-Malachi-Hanson.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/NoireRose/cis371-assignment5-Malachi-Hanson/issues"
+  },
+  "homepage": "https://github.com/NoireRose/cis371-assignment5-Malachi-Hanson#readme"
 }
